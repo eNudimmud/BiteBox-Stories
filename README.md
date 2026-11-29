@@ -6,6 +6,5 @@ Histoires à choix multiple destinées à BiteBox, chacune avec son histoire et 
 | --- | --- |
 | NON-RESPONDER | [non-responder](non-responder/) |
 | TWO-MINUTE JOB | [two-minute-job](two-minute-job/) |
-| 49.9% | [49.9](49.9/) |
 
 Sur BiteBox, tout ce qui s’affiche à l’écran est en anglais.
