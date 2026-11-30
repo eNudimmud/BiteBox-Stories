@@ -1,10 +1,10 @@
 # NON-RESPONDER
 
-BiteBox, 9:16. Court. Un seul fil : le cachet de ce matin. L’univers public de Neuko, sans visite guidée.
+BiteBox, 9:16. Short. One single thread: this morning's pill. Neuko's public universe, without a guided tour.
 
-- [histoire.md](histoire.md) — ce qui se passe, parcours compris
-- [storyboard.md](storyboard.md) — plan par plan : ce qu’on voit, ce qu’on entend, où on est, quand le choix apparaît
+- [story.md](story.md) — what happens, every path included
+- [storyboard.md](storyboard.md) — shot by shot: what you see, what you hear, where you are, when the choice appears
 
-Tu es le héros. On ne voit pas ton visage, sauf quand leur écran te renvoie ton œil.
+You are the hero. We never see your face, except when their screen reflects your eye back at you.
 
-Le cachet gardé en poche, ce n’est pas un objet qu’on « utilise » plus tard. Tu l’avales, l’effet se voit. Tu le gardes, tu échappes à l’effet, et ça reste vrai jusqu’à la fin.
+The pill kept in your pocket is not an item you "use" later. Swallow it, and the effect shows. Keep it, and you escape the effect, and that stays true until the end.

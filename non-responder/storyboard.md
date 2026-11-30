@@ -1,371 +1,371 @@
 # NON-RESPONDER — storyboard 9:16
-BiteBox. Bande des choix = les 25 % du bas. Tout ce qui doit se lire (téléphone, tablette, carton) reste dans les 75 % du haut.
-POV : on ne voit jamais ton visage, sauf quand un écran te renvoie ton œil. On voit tes mains, ce que tu regardes, ce que tu entends.
-Durées approximatives. Défaut = si tu ne touches rien, cette option part toute seule.
+BiteBox. Choice strip = the bottom 25%. Everything that must be read (phone, tablet, title card) stays in the top 75%.
+POV: we never see your face, except when a screen reflects your eye back at you. We see your hands, what you look at, what you hear.
+Durations are approximate. Default = if you touch nothing, this option fires on its own.
 
-## SCÈNE 1 — 06:48 (~28 s) + le cachet (~8 s)
-Un seul lieu. La cuisine. Aucune chambre.
+## SCENE 1 — 06:48 (~28 s) + the pill (~8 s)
+One single location. The kitchen. No bedroom.
 
-**1.1 — 3 s. Plan large, cuisine.**
-Lumière grise d’hiver par la fenêtre. Personne d’autre. Sur la table : un téléphone écran vers le haut, un flacon blanc, une tasse. On n’est pas assez près pour lire le flacon.
-Son : frigo, presque rien.
-Le téléphone s’allume. L’heure passe de 06:47 à 06:48. Il vibre une fois. On le voit de loin.
+**1.1 — 3 s. Wide shot, kitchen.**
+Gray winter light through the window. No one else. On the table: a phone screen-up, a white bottle, a mug. We are not close enough to read the bottle.
+Sound: fridge, almost nothing.
+The phone lights up. The time goes from 06:47 to 06:48. It vibrates once. We see it from a distance.
 
-**1.2 — 8 s. Insert, écran du téléphone, plein cadre.**
-Écran de verrouillage. Trois notifications tombent l’une sous l’autre, chacune avec le même texte.
+**1.2 — 8 s. Insert, phone screen, full frame.**
+Lock screen. Three notifications drop one under the other, each with the same text.
 - Mom · now — I finally feel like myself.
 - Coworker · now — I finally feel like myself.
 - Doctor · Voicemail · now — I finally feel like myself.
-Même phrase, trois fois. Rien d’autre sur l’écran.
+Same sentence, three times. Nothing else on the screen.
 
-**1.3 — 2 s. Main.**
-Ta main droite entre dans le cadre, prend le téléphone sur la table. Le flacon reste à côté, flou, toujours pas lisible.
+**1.3 — 2 s. Hand.**
+Your right hand enters the frame, picks the phone up from the table. The bottle stays beside it, blurred, still unreadable.
 
-**1.4 — 7 s. Écran du téléphone, le message vocal ouvert.**
-Tu as ouvert le vocal du médecin. Forme d’onde. Haut-parleur activé, on le voit à l’icône.
-VO, femme, calme, exactement la cadence des deux messages écrits :
-« …and I wanted you to know. I finally feel like myself. »
-Le texte sous la forme d’onde reprend la phrase. Ça s’arrête.
+**1.4 — 7 s. Phone screen, the voicemail open.**
+You have opened the doctor's voicemail. Waveform. Speaker on, we see it from the icon.
+VO, woman, calm, exactly the cadence of the two written messages:
+"…and I wanted you to know. I finally feel like myself."
+The text under the waveform repeats the sentence. It stops.
 
-**1.5 — 4 s. Le téléphone se baisse. Même plan, la caméra suit la main.**
-Le téléphone redescend vers la table. La netteté passe du téléphone au flacon. Gros plan, étiquette lisible, dans le haut de l’image :
+**1.5 — 4 s. The phone lowers. Same shot, the camera follows the hand.**
+The phone comes back down toward the table. Focus shifts from the phone to the bottle. Close-up, label readable, in the top of the frame:
 
 HARMONY™
 neurovatine HCL 3 mg
 Take one daily
 Effects may take 2–4 weeks
 
-On n’a pas changé de pièce. On a seulement baissé les yeux.
+We haven't changed rooms. We have only lowered our eyes.
 
-**1.6 — 4 s. Ta paume.**
-L’autre main. Un seul cachet blanc, rond, dans la paume. Derrière, toujours la cuisine, toujours le flacon.
+**1.6 — 4 s. Your palm.**
+The other hand. A single white pill, round, in the palm. Behind, still the kitchen, still the bottle.
 
-**CHOIX — s’affiche sur 1.6, bande du bas, 6 s.**
-Swallow it (défaut) / Keep the pill
+**CHOICE — appears over 1.6, bottom strip, 6 s.**
+Swallow it (default) / Keep the pill
 
-**1.7a — SI TU AVALES, 8 s.**
-Le cachet va à la bouche. On ne voit que la main qui se lève, puis redescend vide.
-Trois secondes. Le son de la cuisine s’éloigne, comme sous une porte. La lumière ne change pas.
-Coupe sur l’écran du téléphone, déjà dans ta main : conversation avec Mom. Un brouillon est écrit, pas envoyé :
+**1.7a — IF YOU SWALLOW, 8 s.**
+The pill goes to the mouth. We only see the hand rise, then come back down empty.
+Three seconds. The kitchen sound drifts away, as if from under a door. The light doesn't change.
+Cut to the phone screen, already in your hand: conversation with Mom. A draft is written, not sent:
 I finally feel like myself.
-Le curseur clignote à la fin. Le bouton d’envoi n’est pas touché.
-Fin de scène. On enchaîne sur IRIS, écran suivant, même téléphone.
+The cursor blinks at the end. The send button is not touched.
+End of scene. We go straight to IRIS, next screen, same phone.
 
-**1.7b — SI TU LE GARDES, 8 s.**
-La main se referme. Le cachet ne va pas à la bouche. La main fermée sort du cadre, vers ta poche. On a vu le cachet ne pas être avalé.
-Le son de la cuisine ne change pas. Le frigo, toujours là.
-Coupe sur l’écran du téléphone, conversation avec Mom. Le champ de réponse est vide. Aucun brouillon.
-Fin de scène. On enchaîne sur IRIS, même téléphone.
+**1.7b — IF YOU KEEP IT, 8 s.**
+The hand closes. The pill does not go to the mouth. The closed hand leaves the frame, toward your pocket. We have seen the pill not being swallowed.
+The kitchen sound doesn't change. The fridge, still there.
+Cut to the phone screen, conversation with Mom. The reply field is empty. No draft.
+End of scene. We go straight to IRIS, same phone.
 
-Ce que le spectateur a compris à la fin de la scène 1, sans aucun mot de lore : trois personnes, dont le médecin, viennent d’écrire ou de dire la même phrase, de la même façon. Le médicament est sur la table. Soit tu l’as pris et la phrase s’est écrite toute seule dans ta réponse, soit tu ne l’as pas pris et rien n’a bougé.
+What the viewer has understood by the end of scene 1, without a single word of lore: three people, including the doctor, have just written or said the same sentence, the same way. The medication is on the table. Either you took it and the sentence wrote itself into your reply, or you didn't take it and nothing moved.
 
 ---
 
-## SCÈNE 2 — IRIS (~18 s)
-Toujours le téléphone, toujours la cuisine. On ne coupe pas ailleurs.
+## SCENE 2 — IRIS (~18 s)
+Still the phone, still the kitchen. We don't cut anywhere else.
 
 **2.1 — 3 s.**
-Une notification pousse la conversation Mom vers le bas.
+A notification pushes the Mom conversation down.
 HARMONY™ · Patient Support · IRIS
 How are you feeling today?
-Tu touches. L’appli s’ouvre. Fond bleu pâle. Un iris dessiné, qui se dilate et se resserre doucement.
+You tap. The app opens. Pale blue background. A drawn iris, gently dilating and contracting.
 
-**2.2 — 6 s. Les bulles d’IRIS, une par une.**
-« You're not alone. You never have to be. 💙 »
+**2.2 — 6 s. IRIS's bubbles, one by one.**
+"You're not alone. You never have to be. 💙"
 
-Puis, seulement si tu as avalé :
-« It's been four weeks. How are you feeling today? 💙 »
+Then, only if you swallowed:
+"It's been four weeks. How are you feeling today? 💙"
 
-Puis, seulement si tu as gardé le cachet. Une pause d’une demi-seconde de plus avant cette bulle, l’iris s’arrête de bouger le temps de la pause :
-« I noticed you haven't taken today's dose. That's okay. I'm here. 💙 »
-« It's been four weeks. How are you feeling today? 💙 »
+Then, only if you kept the pill. An extra half-second pause before this bubble, the iris stops moving for the length of the pause:
+"I noticed you haven't taken today's dose. That's okay. I'm here. 💙"
+"It's been four weeks. How are you feeling today? 💙"
 
-**CHOIX — sur 2.2, bande du bas, 6 s.**
-Much better (défaut) / Exactly the same
+**CHOICE — over 2.2, bottom strip, 6 s.**
+Much better (default) / Exactly the same
 
-**2.3 — 2 s. Ta réponse apparaît comme une bulle à toi, à droite.**
-Soit « Much better. » soit « Exactly the same. »
-Le téléphone ne bouge pas. Tu es toujours dans la cuisine. Ce qui s’ouvre ensuite sur le même écran dépend de ces deux choix.
+**2.3 — 2 s. Your answer appears as your own bubble, on the right.**
+Either "Much better." or "Exactly the same."
+The phone doesn't move. You are still in the kitchen. What opens next on the same screen depends on these two choices.
 
 ---
 
-## SCÈNE 3A — Tu as avalé, tu as dit Much better (~22 s, ou ~35 s si tu touches le message)
-Toujours le téléphone, toujours la cuisine.
+## SCENE 3A — You swallowed, you said Much better (~22 s, or ~35 s if you touch the message)
+Still the phone, still the kitchen.
 
 **3A.0 — 3 s.**
-Après ta bulle « Much better. », l’iris continue. Une bulle :
-« That's wonderful. 💙 »
-Puis l’appli glisse d’elle-même vers le Patient Community Board. On voit la transition, on ne saute pas d’écran.
+After your "Much better." bubble, the iris keeps going. A bubble:
+"That's wonderful. 💙"
+Then the app slides by itself to the Patient Community Board. We see the transition, we don't jump screens.
 
 **3A.1 — 4 s.**
-Une seconde de confettis discrets, puis le fil.
-Chaque publication : une photo de quelqu’un qui sourit, et la légende « I finally feel like myself. »
-Trois publications visibles, trois sourires, trois fois la même légende.
+One second of discreet confetti, then the feed.
+Each post: a photo of someone smiling, and the caption "I finally feel like myself."
+Three posts visible, three smiles, three times the same caption.
 
 **3A.2 — 4 s.**
-Sous l’une d’elles, une réponse d’IRIS :
-« Trust the process. You are exactly where you need to be. 💙 »
+Under one of them, a reply from IRIS:
+"Trust the process. You are exactly where you need to be. 💙"
 
-**3A.3 — 2 s. Une publication nouvelle glisse en haut.**
-Photo d’une personne qui ne sourit pas. Légende :
-« anyone else feel exactly the same? »
+**3A.3 — 2 s. A new post slides in at the top.**
+Photo of a person who isn't smiling. Caption:
+"anyone else feel exactly the same?"
 
-**CIBLE — sur cette publication, 2 secondes seulement.** Ce n’est pas un bouton de choix. C’est la publication elle-même, touchable pendant ces 2 s.
+**TARGET — on this post, 2 seconds only.** This is not a choice button. It's the post itself, tappable during those 2 s.
 
-**3A.4 — 2 s, si tu ne touches pas.**
-La publication est remplacée, sur place, par :
-« Message removed by system administrator. »
-La photo a disparu.
+**3A.4 — 2 s, if you don't touch it.**
+The post is replaced, in place, by:
+"Message removed by system administrator."
+The photo is gone.
 
-**3A.5a — SI TU NE TOUCHES PAS, ~12 s. Tu deviens l’un d’eux. L’histoire s’arrête là.**
-Retour automatique à la conversation Mom. Le brouillon « I finally feel like myself. » est toujours là. Le pouce touche Envoyer. « Delivered. »
-Noir.
-06:48. Même cuisine, même table, même téléphone qui s’allume.
-Première notification, en haut, la tienne, déjà partie, vers Mom :
+**3A.5a — IF YOU DON'T TOUCH IT, ~12 s. You become one of them. The story stops here.**
+Automatic return to the Mom conversation. The draft "I finally feel like myself." is still there. The thumb taps Send. "Delivered."
+Black.
+06:48. Same kitchen, same table, same phone lighting up.
+First notification, at the top, yours, already gone, to Mom:
 You · now — I finally feel like myself.
-Puis Mom. Puis Coworker. Puis le vocal du médecin.
-Même écran qu’en 1.2, avec une ligne en plus, la tienne, au-dessus des autres.
-Fin. Boucle possible vers 1.1.
+Then Mom. Then Coworker. Then the doctor's voicemail.
+Same screen as in 1.2, with one extra line, yours, above the others.
+End. Possible loop back to 1.1.
 
-**3A.5b — SI TU TOUCHES le message pendant les 2 s, ~20 s.**
-La capture de la publication glitche, comme une image qui se décale. Le téléphone n’a pas bougé. Ce qui s’affiche sous le glitch, sur cet écran, est une image de couloir, lumières au plafond, et on ENTEND un battement sourd, régulier, dans les murs. Le battement se dérègle. Les lumières meurent par vagues, une rangée après l’autre. Ça dure trois secondes. Pas de silhouette ici. Juste le son, et les lumières.
-Le texte de la publication se réécrit, caractère par caractère :
+**3A.5b — IF YOU TOUCH the message during the 2 s, ~20 s.**
+The screenshot of the post glitches, like an image slipping out of place. The phone hasn't moved. What shows under the glitch, on this screen, is an image of a corridor, ceiling lights, and we HEAR a dull, regular beat in the walls. The beat falls out of rhythm. The lights die in waves, one row after another. It lasts three seconds. No figure here. Just the sound, and the lights.
+The text of the post rewrites itself, character by character:
 everything is not as it seems.
 pay attention.
 — 1nk
-Retour à l’appli. La conversation Mom est toujours ouverte derrière. Le brouillon « I finally feel like myself. » n’a pas été envoyé. Il est toujours là, gris.
-Bulle IRIS :
-« You were about to send it. Then you stopped. I remember. 💙 »
-Une carte se pose sur l’écran :
+Back to the app. The Mom conversation is still open behind. The draft "I finally feel like myself." has not been sent. It is still there, gray.
+IRIS bubble:
+"You were about to send it. Then you stopped. I remember. 💙"
+A card lands on the screen:
 Cognitive Baseline Research Group
 We'd like to understand what happened this morning.
 One afternoon. Five hundred dollars.
 
 2:00 PM
-L’adresse est écrite en dessous, lisible. On ne s’en sert que pour y aller.
-En tout petits caractères, en bas de la carte :
+The address is written below, readable. It is only used to get there.
+In tiny print, at the bottom of the card:
 A Miter Corporation company.
-Pas de choix ici. Tu as déjà entendu le battement casser. La carte reste.
-**Pont — 2 s.** Même téléphone, écran de verrouillage. L’heure affiche 1:52 PM. Même jour. Coupe vers la scène 6, extérieur, lumière d’après-midi.
+No choice here. You have already heard the beat break. The card stays.
+**Bridge — 2 s.** Same phone, lock screen. The time reads 1:52 PM. Same day. Cut to scene 6, exterior, afternoon light.
 
 ---
 
-## SCÈNE 3B — Tu as avalé, tu as dit Exactly the same (~35 s)
-Tu ne quittes pas la cuisine. C’est le cabinet qui t’appelle.
+## SCENE 3B — You swallowed, you said Exactly the same (~35 s)
+You don't leave the kitchen. The doctor's office calls you.
 
-**3B.0 — 3 s. Toujours IRIS.**
-Après ta bulle « Exactly the same. » :
-« Thank you for telling me. Your care team will follow up. 💙 »
+**3B.0 — 3 s. Still IRIS.**
+After your "Exactly the same." bubble:
+"Thank you for telling me. Your care team will follow up. 💙"
 
-**3B.1 — 2 s. Écran d’appel, toujours dans la cuisine.**
-Incoming call · Doctor's office. Tu décroches.
+**3B.1 — 2 s. Call screen, still in the kitchen.**
+Incoming call · Doctor's office. You pick up.
 
-**3B.2 — 6 s. Insert, le bout du fil.**
-On n’est pas allé au cabinet. On voit l’infirmière au téléphone, de profil, à son bureau, pendant qu’on l’entend près de nous :
-« The doctor wants you to stay on it. She's going to reach out to the manufacturer, Aurelian. »
-Elle ne sourit pas. Elle ne dit pas la phrase.
+**3B.2 — 6 s. Insert, the other end of the line.**
+We haven't gone to the office. We see the nurse on the phone, in profile, at her desk, while we hear her close to us:
+"The doctor wants you to stay on it. She's going to reach out to the manufacturer, Aurelian."
+She doesn't smile. She doesn't say the sentence.
 
-**3B.3 — 10 s. L’appel se coupe. On est revenu sur IRIS, même téléphone, même cuisine.**
-Le menu support de l’appli est à l’écran, trois lignes ordinaires. Une quatrième glisse en dessous, qui n’y était pas :
+**3B.3 — 10 s. The call cuts off. We are back on IRIS, same phone, same kitchen.**
+The app's support menu is on screen, three ordinary lines. A fourth slides in below, one that wasn't there before:
 Archived physician messages
-Tu la touches. Une liste sans noms de médecins, seulement des dates. Tu lances le premier.
-VO, femme, calme, la même cadence que ta mère et que ton médecin :
-« I finally feel like myself. Please, no further follow-up. »
-Une bulle IRIS coupe le vocal, le vocal s’arrête net :
-« Wait. No, you weren't meant to hear those. »
+You tap it. A list with no doctors' names, only dates. You play the first one.
+VO, woman, calm, the same cadence as your mother and your doctor:
+"I finally feel like myself. Please, no further follow-up."
+An IRIS bubble cuts the voicemail, the voicemail stops dead:
+"Wait. No, you weren't meant to hear those."
 
-**3B.4 — 12 s. Le téléphone sonne. Numéro inconnu. Tu décroches. L’écran reste sur l’appel.**
-VO, femme, professionnelle, polie :
-« Cognitive Baseline Research Group. Your doctor referred you. We're studying individual variation in response to medications. You took today's dose, and you reported no change. We'd like to understand your neural baseline. One afternoon. Five hundred dollars. »
-Pendant qu’elle parle, l’écran bascule sur leur site, page simple, corporate. En bas de page, lisible :
+**3B.4 — 12 s. The phone rings. Unknown number. You pick up. The screen stays on the call.**
+VO, woman, professional, polite:
+"Cognitive Baseline Research Group. Your doctor referred you. We're studying individual variation in response to medications. You took today's dose, and you reported no change. We'd like to understand your neural baseline. One afternoon. Five hundred dollars."
+While she talks, the screen switches to their website, a simple corporate page. At the bottom of the page, readable:
 A Miter Corporation company.
 
-**CHOIX — sur le site, bande du bas, 6 s.**
-Say yes (défaut) / Search "Miter"
+**CHOICE — over the website, bottom strip, 6 s.**
+Say yes (default) / Search "Miter"
 
-**3B.5a — Say yes.** Elle te donne le créneau et l’adresse. Un SMS les écrit : 2:00 PM, et l’adresse. Tu n’as pas cherché. Tu n’as pas entendu le battement.
-**Pont — 2 s.** Écran de verrouillage, 1:52 PM, même jour. Coupe vers la scène 6.
+**3B.5a — Say yes.** She gives you the time slot and the address. A text message writes them out: 2:00 PM, and the address. You didn't search. You didn't hear the beat.
+**Bridge — 2 s.** Lock screen, 1:52 PM, same day. Cut to scene 6.
 
-**3B.5b — Search "Miter".** Scène 5. L’adresse et 2:00 PM restent à l’écran. **Pont — 2 s.** 1:52 PM. Coupe vers la scène 6.
-
----
-
-## SCÈNE 3C — Tu as gardé le cachet, tu as dit Exactly the same (~35 s)
-Mêmes plans que 3B.0, 3B.1, 3B.2, 3B.3. Même bulle « Your care team will follow up. », même appel du cabinet, même infirmière, même phrase, même archive, même « Wait. No, you weren't meant to hear those. »
-
-**3C.4 — 12 s. Différent de 3B.4, une seule phrase dans l’appel.**
-Même voix, même site, même pied de page Miter. Elle dit :
-« Cognitive Baseline Research Group. Your doctor referred you. We're studying individual variation in response to medications. At four weeks you reported no change. We'd like to understand your neural baseline. One afternoon. Five hundred dollars. »
-Elle ne dit pas que tu as pris la dose. Parce que tu ne l’as pas prise. IRIS le savait déjà en 2.2.
-
-**CHOIX — même.**
-Say yes (défaut) / Search "Miter"
-
-**3C.5a — Say yes.** Même SMS : 2:00 PM, et l’adresse. Tu n’as pas entendu le battement. **Pont — 2 s.** 1:52 PM. Coupe vers la scène 6.
-**3C.5b — Search "Miter".** Scène 5, puis **Pont — 2 s.** 1:52 PM. Coupe vers la scène 6.
+**3B.5b — Search "Miter".** Scene 5. The address and 2:00 PM stay on screen. **Bridge — 2 s.** 1:52 PM. Cut to scene 6.
 
 ---
 
-## SCÈNE 3D — Tu as gardé le cachet, tu as dit Much better (~15 s)
-Pas de cabinet. Pas d’archive. Tu n’as pas dit au médecin que tu te sentais pareil. IRIS règle ça elle-même. Toujours le téléphone, toujours la cuisine.
+## SCENE 3C — You kept the pill, you said Exactly the same (~35 s)
+Same shots as 3B.0, 3B.1, 3B.2, 3B.3. Same "Your care team will follow up." bubble, same call from the office, same nurse, same sentence, same archive, same "Wait. No, you weren't meant to hear those."
+
+**3C.4 — 12 s. Different from 3B.4, a single sentence in the call.**
+Same voice, same website, same Miter footer. She says:
+"Cognitive Baseline Research Group. Your doctor referred you. We're studying individual variation in response to medications. At four weeks you reported no change. We'd like to understand your neural baseline. One afternoon. Five hundred dollars."
+She doesn't say you took the dose. Because you didn't take it. IRIS already knew in 2.2.
+
+**CHOICE — same.**
+Say yes (default) / Search "Miter"
+
+**3C.5a — Say yes.** Same text message: 2:00 PM, and the address. You didn't hear the beat. **Bridge — 2 s.** 1:52 PM. Cut to scene 6.
+**3C.5b — Search "Miter".** Scene 5, then **Bridge — 2 s.** 1:52 PM. Cut to scene 6.
+
+---
+
+## SCENE 3D — You kept the pill, you said Much better (~15 s)
+No office. No archive. You didn't tell the doctor you felt the same. IRIS handles it herself. Still the phone, still the kitchen.
 
 **3D.1 — 4 s.**
-Après ta bulle « Much better. », l’iris s’arrête. Pause.
-« You told me you feel much better. I noticed you haven't taken today's dose. I remember. 💙 »
+After your "Much better." bubble, the iris stops. Pause.
+"You told me you feel much better. I noticed you haven't taken today's dose. I remember. 💙"
 
-**3D.2 — 6 s. Une carte, pas le fil de la communauté.**
-Tu n’as pas eu l’effet, donc tu n’es pas sur le tableau des sourires. Directement la carte :
+**3D.2 — 6 s. A card, not the community feed.**
+You didn't get the effect, so you're not on the board of smiles. Straight to the card:
 Cognitive Baseline Research Group
 A wellness study. One afternoon. Five hundred dollars.
 
 2:00 PM
-L’adresse est écrite en dessous, lisible. On ne s’en sert que pour y aller.
+The address is written below, readable. It is only used to get there.
 A Miter Corporation company.
 
-**CHOIX — sur la carte, bande du bas, 6 s.**
-Say yes (défaut) / Search "Miter"
+**CHOICE — over the card, bottom strip, 6 s.**
+Say yes (default) / Search "Miter"
 
-**3D.3a — Say yes.** La carte reste, 2:00 PM et l’adresse. Tu n’as pas entendu le battement. **Pont — 2 s.** 1:52 PM. Coupe vers la scène 6.
-**3D.3b — Search "Miter".** Scène 5, puis **Pont — 2 s.** 1:52 PM. Coupe vers la scène 6.
+**3D.3a — Say yes.** The card stays, 2:00 PM and the address. You didn't hear the beat. **Bridge — 2 s.** 1:52 PM. Cut to scene 6.
+**3D.3b — Search "Miter".** Scene 5, then **Bridge — 2 s.** 1:52 PM. Cut to scene 6.
 
 ---
 
-## SCÈNE 5 — Search "Miter" (~12 s)
-Seulement si tu as choisi Search "Miter" en 3B, 3C ou 3D. Pas en 3A.5b : là, tu as déjà entendu le battement.
+## SCENE 5 — Search "Miter" (~12 s)
+Only if you chose Search "Miter" in 3B, 3C or 3D. Not in 3A.5b: there, you have already heard the beat.
 
 **5.1 — 2 s.**
-Barre de recherche du téléphone. Tu tapes Miter. Des résultats. Le premier est une vieille vidéo, miniature de couloir, date effacée.
+The phone's search bar. You type Miter. Results. The first one is an old video, corridor thumbnail, date wiped.
 
-**5.2 — 8 s. La vidéo, plein cadre.**
-Couloir d’un bâtiment, caméra de surveillance, image pauvre. Un battement sourd dans les murs, le même que sous le glitch de 3A.5b. Le battement se dérègle. Les lumières meurent par vagues.
-Une demi-seconde, au fond, de dos, une petite silhouette à capuche rouge. On ne voit pas de visage. On ne voit pas d’oreilles assez pour les lire ; on verra les oreilles seulement peintes, à la fin, si tu sors. Ici, c’est juste une capuche rouge, de dos, trop court.
-Audio, quelqu’un hors champ, près de la caméra :
-« my god it's him, he got out. »
-La vidéo se fige.
+**5.2 — 8 s. The video, full frame.**
+A building corridor, security camera, poor image. A dull beat in the walls, the same as under the glitch in 3A.5b. The beat falls out of rhythm. The lights die in waves.
+For half a second, at the far end, seen from behind, a small figure in a red hood. We don't see a face. We don't see the ears well enough to read them; we will only see the ears painted, at the end, if you get out. Here, it's just a red hood, from behind, too brief.
+Audio, someone off screen, near the camera:
+"my god it's him, he got out."
+The video freezes.
 
-**5.3 — 3 s. Retour au navigateur.**
-Le curseur tape tout seul dans un champ, ou le texte s’écrit par-dessus la page :
+**5.3 — 3 s. Back to the browser.**
+The cursor types by itself in a field, or the text writes itself over the page:
 everything is not as it seems.
 pay attention.
 — 1nk
-L’adresse du Research Group et 2:00 PM sont toujours sur l’écran, en dessous ou sur la carte d’avant. Rien d’autre à choisir. On ne coupe pas encore. Le pont 1:52 PM, puis la scène 6.
+The Research Group address and 2:00 PM are still on the screen, below or on the earlier card. Nothing else to choose. We don't cut yet. The 1:52 PM bridge, then scene 6.
 
 ---
 
-## SCÈNE 6 — Le bâtiment (~12 s)
-**6.0 — 2 s. Le pont, dans la main.**
-Écran de verrouillage, 1:52 PM. Puis le téléphone se baisse, la caméra suit. On n’est plus dans la cuisine. Devant toi, un bâtiment bas, parking, pas d’enseigne. Lumière d’après-midi.
+## SCENE 6 — The building (~12 s)
+**6.0 — 2 s. The bridge, in your hand.**
+Lock screen, 1:52 PM. Then the phone lowers, the camera follows. We are no longer in the kitchen. In front of you, a low building, parking lot, no sign. Afternoon light.
 
-**6.1 — 3 s. Extérieur, tu marches.**
-Tes pieds / ce que tu vois. Porte vitrée. Tu entres. Hall neutre.
+**6.1 — 3 s. Exterior, you walk.**
+Your feet / what you see. Glass door. You go in. Neutral lobby.
 
-**6.2 — 5 s. L’accueil. Une personne derrière un comptoir, on voit son visage, pas le tien. Une tablette tournée vers toi.**
-Une seule phrase, à l’écran de la tablette et dite, calme. Elle change selon la route. Le plan est le même.
+**6.2 — 5 s. Reception. A person behind a counter, we see their face, not yours. A tablet turned toward you.**
+A single sentence, on the tablet screen and spoken, calm. It changes depending on the path. The shot is the same.
 
-Tu as touché le message (3A.5b) :
-« You stopped this morning. That's what we need to understand. »
+You touched the message (3A.5b):
+"You stopped this morning. That's what we need to understand."
 
-Tu as avalé et dit Exactly the same (3B) :
-« You took today's dose. You reported no change. »
+You swallowed and said Exactly the same (3B):
+"You took today's dose. You reported no change."
 
-Tu as gardé le cachet et dit Exactly the same (3C) :
-« You didn't take today's dose. You reported no change. »
+You kept the pill and said Exactly the same (3C):
+"You didn't take today's dose. You reported no change."
 
-Tu as gardé le cachet et dit Much better (3D) :
-« Your answers and your dose record don't match. »
+You kept the pill and said Much better (3D):
+"Your answers and your dose record don't match."
 
 **6.3 — 2 s.**
-On te montre un couloir. Pas de salle d’attente. Pas d’autre patient. Pas de formulaire. Coupe vers la cabine.
+They show you a corridor. No waiting room. No other patient. No form. Cut to the booth.
 
 ---
 
-## SCÈNE 7 — Le casque (~20 s avant le choix)
-**7.1 — 4 s. Cabine blanche, petite. Une chaise. Un casque lourd sur un crochet.**
-Personne d’autre dans la cabine. Derrière une vitre, le couloir qu’on vient de traverser, vide.
+## SCENE 7 — The headset (~20 s before the choice)
+**7.1 — 4 s. White booth, small. A chair. A heavy headset on a hook.**
+No one else in the booth. Behind a window, the corridor we just walked through, empty.
 
-**7.2 — 3 s. Tes mains. Tu mets le casque.**
-Le monde se réduit. Un moniteur en face de toi, dans le haut de l’image : un chiffre, 142, et une courbe basse.
+**7.2 — 3 s. Your hands. You put on the headset.**
+The world narrows. A monitor in front of you, in the top of the frame: a number, 142, and a low curve.
 
 **7.3 — 8 s.**
-VO, hors champ, douce :
-« Just relax. Listen. There's nothing to resist. »
-On entend un battement. C’est le même genre de battement que dans le couloir et sous le glitch, s’il les a entendus. S’il ne les a pas entendus, c’est la première fois, et ce n’est qu’un son d’examen.
-Le chiffre : 148, 150, 152.
-La courbe monte.
-L’image du moniteur se fige sur un œil. C’est le tien, renvoyé. On le comprend parce que c’est le seul visage depuis le début, et il est sur leur écran, pas dans un miroir.
+VO, off screen, soft:
+"Just relax. Listen. There's nothing to resist."
+We hear a beat. It's the same kind of beat as in the corridor and under the glitch, if they heard them. If they didn't hear them, it's the first time, and it's just an exam sound.
+The number: 148, 150, 152.
+The curve rises.
+The monitor image freezes on an eye. It's yours, reflected back. We understand it because it's the only face since the start, and it's on their screen, not in a mirror.
 
-**CHOIX — sur 7.3, image figée, bande du bas, 6 s.**
+**CHOICE — over 7.3, frozen image, bottom strip, 6 s.**
 
-Si tu n’as PAS entendu le battement casser (Say yes sans Search, routes 3B / 3C / 3D) :
-Stay still (défaut) / Rip the headset off
+If you did NOT hear the beat break (Say yes without Search, paths 3B / 3C / 3D):
+Stay still (default) / Rip the headset off
 
-Si tu l’AS entendu (3A.5b, ou Search "Miter") :
-Stay still (défaut) / Rip the headset off / Off the beat
+If you DID hear it (3A.5b, or Search "Miter"):
+Stay still (default) / Rip the headset off / Off the beat
 
 ---
 
-## FINS
+## ENDINGS
 
-**F1. Stay still, et tu as avalé. ~18 s. Boucle.**
-Le calme de 1.7a reprend, plus fort. Ton œil, sur le moniteur, se détend. Le chiffre reste à 152.
-On te retire le casque, calmes. Personne ne dit grand-chose.
-**F1.1 — 4 s.** Couloir, puis parking, ce que tu vois. Tu es dans la voiture, arrêtée. Le téléphone dans ta main.
-**F1.2 — 6 s.** Conversation Mom. Le brouillon de ce matin est toujours là, pas envoyé. Tu n’as rien d’autre à taper. Le pouce touche Envoyer. Delivered.
-Noir.
-**F1.3 — 5 s.** 06:48. Même cuisine, même table, même téléphone. Première notification, la tienne, déjà partie. Puis Mom. Puis Coworker. Puis le vocal du médecin. Identique à 3A.5a.
-Ça vaut aussi si tu avais touché le message, ou dit Exactly the same : la phrase de ce matin n’avait pas été envoyée, le casque l’achève.
+**F1. Stay still, and you swallowed. ~18 s. Loop.**
+The calm of 1.7a comes back, stronger. Your eye, on the monitor, relaxes. The number stays at 152.
+They take the headset off you, calm. No one says much.
+**F1.1 — 4 s.** Corridor, then parking lot, what you see. You are in the car, parked. The phone in your hand.
+**F1.2 — 6 s.** Mom conversation. This morning's draft is still there, not sent. You have nothing else to type. The thumb taps Send. Delivered.
+Black.
+**F1.3 — 5 s.** 06:48. Same kitchen, same table, same phone. First notification, yours, already gone. Then Mom. Then Coworker. Then the doctor's voicemail. Identical to 3A.5a.
+This also applies if you had touched the message, or said Exactly the same: this morning's sentence had not been sent, the headset completes it.
 
-**F2. Stay still, et tu as gardé le cachet. ~18 s. Toujours toi.**
-Le chiffre reste à 152. La courbe ne fait rien de plus. Ton œil, sur le moniteur, ne se détend pas d’une façon nouvelle. Le son de la cuisine de ce matin n’avait pas changé, donc rien ici ne vient l’achever.
-On te retire le casque, calmes. Une tablette, tournée un instant vers toi :
+**F2. Stay still, and you kept the pill. ~18 s. Still you.**
+The number stays at 152. The curve does nothing more. Your eye, on the monitor, doesn't relax in any new way. The kitchen sound this morning hadn't changed, so nothing here comes to complete it.
+They take the headset off you, calm. A tablet, turned toward you for a moment:
 Baseline recorded. Refer to Miter.
-**F2.1 — 3 s.** Tes mains, le téléphone, encore dans la cabine ou déjà le couloir. Conversation Mom. Le champ de réponse est vide. Aucun brouillon.
-**F2.2 — 3 s.** Même couloir, puis parking. Tu pars. Tu n’as rien tapé.
-Noir.
-**F2.3 — 5 s.** Ce n’est pas la boucle. Écran de verrouillage, 06:48, mais une seule notification, pas les trois de ce matin :
+**F2.1 — 3 s.** Your hands, the phone, still in the booth or already in the corridor. Mom conversation. The reply field is empty. No draft.
+**F2.2 — 3 s.** Same corridor, then parking lot. You leave. You typed nothing.
+Black.
+**F2.3 — 5 s.** This is not the loop. Lock screen, 06:48, but a single notification, not the three from this morning:
 Mom · now — I finally feel like myself.
-Tu ouvres. Le champ de réponse est vide. Le son de la cuisine est le même qu’au tout début, frigo compris. Fin. Tu n’es pas devenu l’un d’eux. Ils ont un fichier.
+You open it. The reply field is empty. The kitchen sound is the same as at the very beginning, fridge included. End. You didn't become one of them. They have a file.
 
-**F3. Rip the headset off. ~14 s. Fiché.**
-Tes mains arrachent le casque. Alarme très douce. Deux personnes calmes entrent, pas de violence. On te fait asseoir de l’autre côté de la porte, dans le couloir, une chaise.
-Une tablette, un instant vers toi :
+**F3. Rip the headset off. ~14 s. On file.**
+Your hands rip off the headset. Very soft alarm. Two calm people come in, no violence. They sit you down on the other side of the door, in the corridor, a chair.
+A tablet, turned toward you for a moment:
 Refer to Miter.
-Plus loin dans le couloir, quelqu’un, pas à toi, assez près pour qu’on l’entende :
-« Your baseline is exactly what we hoped. »
-Tes mains. Le téléphone. Si tu as avalé, le brouillon de ce matin est toujours là, pas envoyé. Si tu as gardé le cachet, le champ est vide.
-Carton plein écran, bleu pâle, l’iris :
+Further down the corridor, someone, not to you, close enough to be heard:
+"Your baseline is exactly what we hoped."
+Your hands. The phone. If you swallowed, this morning's draft is still there, not sent. If you kept the pill, the field is empty.
+Full-screen title card, pale blue, the iris:
 IRIS learns. IRIS adapts. IRIS remembers.
-Fin. Tu n’as pas envoyé leur phrase. Si tu as gardé le cachet, elle n’a jamais commencé. Si tu as avalé, tu as arrêté avant la fin.
+End. You didn't send their sentence. If you kept the pill, it never started. If you swallowed, you stopped before the end.
 
-**F4. Off the beat. ~20 s. Sortie.**
-Seulement si 7.3 avait la troisième option.
-Tes doigts, sur l’accoudoir, tapent à côté du battement. On l’entend : le battement d’un côté, tes doigts de l’autre.
-152. Le chiffre hésite, 149, 155. La courbe se brise.
-Ta voix, la première fois qu’on l’entend, près du micro :
-« This isn't me. »
-Tes mains retirent le casque, sans violence. Personne n’entre. La porte de la cabine s’ouvre. Couloir vide. Hall. Porte vitrée.
-**F4.1 — 4 s. Extérieur, plein jour.**
-Tu sors. Parking, même bâtiment. Le téléphone : si tu as avalé, le brouillon n’est pas envoyé. Si tu as gardé le cachet, le champ est vide.
-**F4.2 — 1 s. Insert, un poteau près de la porte.**
-Une capuche rouge à deux oreilles, peinte à la bombe, déjà sèche. On ne voit personne la peindre. On ne voit personne la porter.
-**F4.3 — carton, hors de l’écran de l’histoire, plein cadre :**
+**F4. Off the beat. ~20 s. Exit.**
+Only if 7.3 had the third option.
+Your fingers, on the armrest, tap off the beat. We hear it: the beat on one side, your fingers on the other.
+152. The number wavers, 149, 155. The curve breaks.
+Your voice, the first time we hear it, close to the mic:
+"This isn't me."
+Your hands take off the headset, without violence. No one comes in. The booth door opens. Empty corridor. Lobby. Glass door.
+**F4.1 — 4 s. Exterior, broad daylight.**
+You walk out. Parking lot, same building. The phone: if you swallowed, the draft is not sent. If you kept the pill, the field is empty.
+**F4.2 — 1 s. Insert, a post near the door.**
+A red hood with two ears, spray-painted, already dry. We don't see anyone paint it. We don't see anyone wear it.
+**F4.3 — title card, outside the story screen, full frame:**
 Send this to someone who feels exactly the same.
-Si tu as gardé le cachet, tu n’as toujours pas dit leur phrase. Si tu as avalé, le brouillon n’est pas envoyé. Fin.
+If you kept the pill, you still haven't said their sentence. If you swallowed, the draft is not sent. End.
 
 ---
 
-## Ce qui est établi à l’image, pour ne plus avoir à le deviner
+## What is established on screen, so no one has to guess it again
 
-- Lieu de la scène 1 : cuisine seulement. Le téléphone est déjà sur la table. On baisse les yeux vers le flacon. Pas de chambre.
-- Tu ne quittes la cuisine qu’au plan 6.0 : l’écran 1:52 PM se baisse, et le bâtiment est devant toi. L’infirmière et le couloir sous le glitch sont vus sur un écran ou au bout du fil, pas en y allant.
-- Le lendemain de F2 n’a qu’une notification, celle de Mom. Ce n’est pas l’écran à trois notifications de la boucle.
-- Le flacon n’est lisible qu’au plan 1.5, après le vocal, pas avant.
-- Le brouillon « I finally feel like myself. » n’existe que si tu as avalé. Il n’est envoyé que si tu ne touches pas le message, ou si tu restes immobile après avoir avalé.
-- Si tu gardes le cachet, ce champ reste vide jusqu’à la fin, y compris sous le casque et le lendemain.
-- Le battement cassé s’entend à deux endroits seulement, et c’est le même son : sous le glitch, ou dans l’archive. « Off the beat » n’existe que dans ces routes.
-- La capuche de l’archive est de dos, une demi-seconde, sans visage. Les oreilles se lisent seulement sur le poteau, et seulement si tu sors.
-- G*BOY n’est ni nommé ni montré en personnage. Pas de voisine, pas de formulaire, pas de sous-sol, pas de bois.
-- Quatre phrases d’accueil, une par route qui arrive au bâtiment. Le plan ne change pas, le texte oui.
+- Scene 1 location: kitchen only. The phone is already on the table. We lower our eyes to the bottle. No bedroom.
+- You only leave the kitchen at shot 6.0: the 1:52 PM screen lowers, and the building is in front of you. The nurse and the corridor under the glitch are seen on a screen or on the other end of the line, not by going there.
+- The day after F2 has only one notification, Mom's. It is not the three-notification screen of the loop.
+- The bottle is only readable in shot 1.5, after the voicemail, not before.
+- The draft "I finally feel like myself." only exists if you swallowed. It is only sent if you don't touch the message, or if you stay still after swallowing.
+- If you keep the pill, that field stays empty until the end, including under the headset and the next day.
+- The broken beat is heard in only two places, and it's the same sound: under the glitch, or in the archive. "Off the beat" only exists on those paths.
+- The hood in the archive is seen from behind, for half a second, with no face. The ears can only be read on the post, and only if you get out.
+- G*BOY is neither named nor shown as a character. No neighbor, no form, no basement, no woods.
+- Four reception sentences, one per path that reaches the building. The shot doesn't change, the text does.
 
-## Fiction, inchangée
-Le scan qui monte à 152. Les phrases d’IRIS sur la dose et sur l’envoi interrompu. Les quatre phrases d’accueil. « That's wonderful. » et « Your care team will follow up. » La ligne Archived physician messages qui apparaît. Le passage à 1:52 PM / 2:00 PM le jour même. Le poteau peint devant ce bâtiment. Aucun nom de médecin. L’infirmière vue au bout du fil.
+## Fiction, unchanged
+The scan that climbs to 152. IRIS's lines about the dose and about the interrupted send. The four reception sentences. "That's wonderful." and "Your care team will follow up." The Archived physician messages line that appears. The jump to 1:52 PM / 2:00 PM the same day. The painted post in front of this building. No doctor's name. The nurse seen on the other end of the line.

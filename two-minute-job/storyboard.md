@@ -1,417 +1,417 @@
 # TWO-MINUTE JOB — storyboard 9:16
-BiteBox. Bande des choix = les 25 % du bas. Tout ce qui doit se lire (pancartes, serviette, écrans, ticket, cartons) reste dans les 75 % du haut.
-POV : tu es le braqueur. On ne voit jamais ton visage, sauf sur le moniteur de surveillance de la banque et sur la télé du bar, et seulement si tu as gardé tes lunettes de soleil. On voit tes mains, ce que tu regardes, ce que tu entends.
-Durées approximatives. Défaut = si tu ne touches rien, cette option part toute seule.
-Un parcours dure environ 2 min 10.
+BiteBox. Choice strip = the bottom 25%. Everything that must be read (signs, napkin, screens, ticket, title cards) stays in the top 75%.
+POV: you are the robber. We never see your face, except on the bank's security monitor and on the bar TV, and only if you kept your sunglasses. We see your hands, what you look at, what you hear.
+Durations are approximate. Default = if you touch nothing, this option fires on its own.
+One path lasts about 2 min 10.
 
-Trois lieux, dans cet ordre, et on voit chaque passage : le marché aux puces de Tisha-Wocka → le camion sur la route → la rue de la banque à Ocean Beach (banque, trottoir, plage d’en face). On ne quitte cette rue qu’à bord du camion (Stick to the plan) ou du bus de la fête (Blend in, en flamant). On voit le véhicule partir. Hide in the vault ne sort pas de la banque.
+Three locations, in this order, and we see each transition: the Tisha-Wocka flea market → the truck on the road → the bank's street in Ocean Beach (bank, sidewalk, beach across the road). We only leave this street aboard the truck (Stick to the plan) or the party bus (Blend in, as a flamingo). We see the vehicle leave. Hide in the vault doesn't leave the bank.
 
 ---
 
-## SCÈNE 1 — 11:20, le marché aux puces de Tisha-Wocka (~22 s + cible + choix)
-Un seul lieu. Tu ne bouges que de quelques mètres, de l’allée au stand.
+## SCENE 1 — 11:20, the Tisha-Wocka flea market (~22 s + target + choice)
+One single location. You only move a few meters, from the aisle to the stall.
 
-**1.1 — 3 s. Plan large, une allée du marché.**
-Bâches de couleur, soleil blanc qui passe à travers. Des stands serrés, des pancartes en carton : GENUINE FAKES, 3 FOR $10. Le bord de l’image est légèrement teinté et on devine, aux deux coins du haut, le bord d’une monture : tu portes des lunettes de soleil.
-Son : salsa d’une radio, un générateur, des gens qui marchandent.
-À gauche du cadre, un grand type, coup de soleil, chemise pastel brodée LIL’ SCOOP sur la poche. C’est Ray-Ray. Il est à côté de toi, il te regarde.
+**1.1 — 3 s. Wide shot, a market aisle.**
+Colored tarps, white sun shining through. Packed stalls, cardboard signs: GENUINE FAKES, 3 FOR $10. The edge of the image is slightly tinted and, in both top corners, we can make out the edge of a frame: you're wearing sunglasses.
+Sound: salsa from a radio, a generator, people haggling.
+On the left of the frame, a big guy, sunburned, pastel shirt embroidered LIL’ SCOOP on the pocket. That's Ray-Ray. He is next to you, looking at you.
 
-**1.2 — 5 s. Tes mains, et lui.**
-Ta main droite entre dans le bas du cadre, paume ouverte. Ray-Ray y claque deux billets de vingt.
-Ray-Ray : « Forty bucks, cuz. Get a disguise. Bank's at noon. »
-Son doigt vient vers la caméra et tapote la monture en haut de l’image. Petit clic de plastique.
-Ray-Ray : « And sunglasses are not a disguise. »
-Il montre un stand du menton, se retourne, part vers le bout de l’allée.
-Ray-Ray, en marchant : « I'll get the truck. »
-On le voit s’éloigner jusqu’au soleil du parking, au fond.
+**1.2 — 5 s. Your hands, and him.**
+Your right hand enters the bottom of the frame, palm open. Ray-Ray slaps two twenties into it.
+Ray-Ray: "Forty bucks, cuz. Get a disguise. Bank's at noon."
+His finger comes toward the camera and taps the frame at the top of the image. Small plastic click.
+Ray-Ray: "And sunglasses are not a disguise."
+He nods toward a stall, turns around, heads for the end of the aisle.
+Ray-Ray, walking: "I'll get the truck."
+We watch him walk away into the sunlight of the parking lot, in the background.
 
-**1.3 — 4 s. Tu avances jusqu’au stand.**
-La caméra avance, même allée, sans coupe. Le stand : un vendeur qui porte trois paires de lunettes de soleil l’une sur l’autre.
-Deux articles pendus devant lui, une étiquette $40 sur chacun :
-- un costume de mascotte flamant rose, tête comprise, gros bec ;
-- un uniforme de police bleu, casquette, et sur l’écusson de poitrine, bien lisible : POILCE.
-Vendeur, en montrant l’uniforme : « Very official. »
+**1.3 — 4 s. You walk up to the stall.**
+The camera moves forward, same aisle, no cut. The stall: a vendor wearing three pairs of sunglasses stacked on top of each other.
+Two items hanging in front of him, a $40 tag on each:
+- a pink flamingo mascot costume, head included, big beak;
+- a blue police uniform, cap, and on the chest badge, clearly readable: POILCE.
+Vendor, pointing at the uniform: "Very official."
 
-**1.4 — 3 s. Insert, le comptoir.**
-Un bac en carton plein de petites cornes de brume (bombe + trompette en plastique). Écrit au feutre sur le bac :
+**1.4 — 3 s. Insert, the counter.**
+A cardboard bin full of small air horns (canister + plastic trumpet). Written in marker on the bin:
 FREE AIR HORNS — MOSTLY WORK
 
-**CIBLE — sur le bac, 2 secondes seulement.** Ce n’est pas un bouton de choix. C’est le bac lui-même, touchable pendant ces 2 s.
+**TARGET — on the bin, 2 seconds only.** This is not a choice button. It's the bin itself, tappable during those 2 s.
 
-**1.5a — SI TU TOUCHES, 2 s.**
-Ta main gauche prend une corne dans le bac et la glisse dans ta poche. Le vendeur, sans lever les yeux : « Mostly. »
+**1.5a — IF YOU TOUCH IT, 2 s.**
+Your left hand takes a horn from the bin and slips it into your pocket. The vendor, without looking up: "Mostly."
 
-**1.5b — SI TU NE TOUCHES PAS, 1 s.**
-Le vendeur tire le bac sous le comptoir. Il disparaît.
+**1.5b — IF YOU DON'T TOUCH IT, 1 s.**
+The vendor pulls the bin under the counter. It disappears.
 
-**1.6 — 4 s. Le vendeur décroche les deux articles et les tend vers toi, un dans chaque main.**
-Le flamant à gauche, l’uniforme à droite. Les deux billets sont toujours dans ta main, au bas du cadre.
+**1.6 — 4 s. The vendor takes down both items and holds them out to you, one in each hand.**
+The flamingo on the left, the uniform on the right. The two bills are still in your hand, at the bottom of the frame.
 
-**CHOIX — s’affiche sur 1.6, bande du bas, 6 s.**
-Flamingo suit / POILCE uniform / Just sunglasses (défaut)
+**CHOICE — appears over 1.6, bottom strip, 6 s.**
+Flamingo suit / POILCE uniform / Just sunglasses (default)
 
 **1.7a — FLAMINGO SUIT, 5 s.**
-Tes mains donnent les deux billets. Elles enfilent des moufles à plumes roses. La tête du flamant descend sur la caméra : noir une demi-seconde, puis tu vois à travers une grille rose, dans le bec. Elle reste aux bords de l’image jusqu’à ce que tu l’enlèves.
-Un miroir sur pied, à côté du stand : un flamant rose entier, de la tête aux pattes.
-Vendeur : « Majestic. »
+Your hands hand over the two bills. They pull on pink feathered mittens. The flamingo head comes down over the camera: black for half a second, then you see through a pink mesh, inside the beak. It stays at the edges of the image until you take it off.
+A standing mirror, next to the stall: a whole pink flamingo, head to feet.
+Vendor: "Majestic."
 
 **1.7b — POILCE UNIFORM, 5 s.**
-Tes mains donnent les deux billets. Elles boutonnent la chemise bleue par-dessus ton t-shirt, posent la casquette. Les manches bleues sont dans le cadre à partir de maintenant.
-Le miroir sur pied, cadré du torse aux genoux : l’écusson POILCE.
-Vendeur : « Very official. »
+Your hands hand over the two bills. They button the blue shirt over your t-shirt, put on the cap. The blue sleeves are in the frame from now on.
+The standing mirror, framed from chest to knees: the POILCE badge.
+Vendor: "Very official."
 
 **1.7c — JUST SUNGLASSES, 3 s.**
-Tes mains plient les deux billets et les glissent dans ta poche. Le bord teinté de l’image ne change pas. Le vendeur hausse les épaules et raccroche les deux articles.
+Your hands fold the two bills and slip them into your pocket. The tinted edge of the image doesn't change. The vendor shrugs and hangs both items back up.
 
-**1.8 — 6 s. Le parking. On voit le trajet.**
-Tu remontes l’allée, la caméra marche, le soleil du parking au bout. Un camion de glaces pastel, un cornet géant en plastique sur le toit, LIL’ SCOOP peint sur le flanc. Ray-Ray est au volant. Ta main ouvre la portière passager. Tu montes. Il tourne la tête vers toi.
-Selon le choix :
-- flamant : « …You're a flamingo. »
-- uniforme : il lit l’écusson. « Poil… say? »
-- lunettes : « Those are the same sunglasses. »
+**1.8 — 6 s. The parking lot. We see the walk.**
+You walk back up the aisle, the camera walking, the sunlit parking lot at the end. A pastel ice cream truck, a giant plastic cone on the roof, LIL’ SCOOP painted on the side. Ray-Ray is at the wheel. Your hand opens the passenger door. You get in. He turns his head toward you.
+Depending on the choice:
+- flamingo: "…You're a flamingo."
+- uniform: he reads the badge. "Poil… say?"
+- sunglasses: "Those are the same sunglasses."
 
-Ce que le spectateur a compris à la fin de la scène 1 : il va braquer une banque à midi avec son cousin, qui conduit un camion de glaces. Il a un déguisement ridicule ou aucun. Il a peut-être une corne de brume dans la poche.
+What the viewer has understood by the end of scene 1: they are going to rob a bank at noon with their cousin, who drives an ice cream truck. They have a ridiculous disguise or none. They may have an air horn in their pocket.
 
 ---
 
-## SCÈNE 2 — 11:52, la route jusqu’à Ocean Beach (~24 s)
-On est dans le camion, assis à droite de Ray-Ray, du marché jusqu’à la banque. Le déguisement reste au bord de l’image (grille rose, manches bleues, ou bord teinté), rien d’autre ne change.
+## SCENE 2 — 11:52, the road to Ocean Beach (~24 s)
+We're in the truck, sitting to the right of Ray-Ray, from the market to the bank. The disguise stays at the edge of the image (pink mesh, blue sleeves, or tinted edge), nothing else changes.
 
-**2.1 — 3 s. La cabine.**
-Ray-Ray tourne la clé. Sur le toit, la musique du camion part toute seule, à fond : une petite mélodie de glacier, joyeuse, criarde. Il frappe le tableau de bord du poing. Elle continue. Il frappe encore. Elle s’arrête.
-Ray-Ray : « It does that. »
+**2.1 — 3 s. The cab.**
+Ray-Ray turns the key. On the roof, the truck's music starts by itself, full blast: a little ice cream jingle, cheerful, shrill. He punches the dashboard. It keeps going. He hits it again. It stops.
+Ray-Ray: "It does that."
 
-**2.2 — 5 s. Le pare-brise.**
-Le camion roule sur une chaussée au-dessus de l’eau turquoise. Au bout, la ligne d’Ocean Beach : hôtels art déco pastel, palmiers, sable blanc. Horloge du tableau de bord, dans le haut du cadre : 11:52.
+**2.2 — 5 s. The windshield.**
+The truck drives along a causeway over turquoise water. At the end, the Ocean Beach skyline: pastel art deco hotels, palm trees, white sand. Dashboard clock, in the top of the frame: 11:52.
 
-**2.3 — 5 s. La serviette.**
-Ray-Ray, une main sur le volant, te tend une serviette en papier. Tes mains la prennent et la lèvent dans le haut du cadre. Son plan, au feutre :
+**2.3 — 5 s. The napkin.**
+Ray-Ray, one hand on the wheel, hands you a paper napkin. Your hands take it and raise it into the top of the frame. His plan, in marker:
 FRI 12:00 ARMORED TRUCK
 VAULT OPEN 2 MIN
 IN. BAG. OUT.
-Puis il pose une oreillette dans ta paume.
-Ray-Ray : « Vault's open two minutes. In, bag, out. I'm right here. »
-Tu glisses la serviette dans ta poche.
+Then he puts an earpiece in your palm.
+Ray-Ray: "Vault's open two minutes. In, bag, out. I'm right here."
+You slip the napkin into your pocket.
 
-**2.4 — 6 s. Garé. Le pare-brise, panoramique lent de gauche à droite.**
-Le camion se gare le long du trottoir. Droit devant, une petite banque pastel, colonnes rose saumon, enseigne : CORAL COAST SAVINGS & LOAN.
-À gauche, un bus de fête garé, banderole : FLAMINGO FLING · BRIDE SQUAD. Des filles en costumes de flamants roses et bouées flamants en descendent en hurlant et courent vers le sable. Une porte un voile.
-En face, de l’autre côté de la rue, un bar de plage. Une télé au-dessus du comptoir, la météo à l’écran.
-Une voiture de police passe au pas, entre le camion et la banque, et disparaît à droite.
+**2.4 — 6 s. Parked. The windshield, slow pan from left to right.**
+The truck parks along the sidewalk. Straight ahead, a small pastel bank, salmon-pink columns, sign: CORAL COAST SAVINGS & LOAN.
+On the left, a parked party bus, banner: FLAMINGO FLING · BRIDE SQUAD. Girls in pink flamingo costumes and flamingo pool floats pour out screaming and run toward the sand. One wears a veil.
+Opposite, across the street, a beach bar. A TV above the counter, the weather on screen.
+A police car rolls by at walking pace, between the truck and the bank, and disappears to the right.
 
-**2.5 — 3 s. 11:59 devient 12:00 sur l’horloge du tableau de bord.**
-Un fourgon blindé se gare devant la banque. Deux gardes en descendent et poussent un chariot chargé de sacs de toile vers la porte.
-Ray-Ray : « Go. »
+**2.5 — 3 s. 11:59 becomes 12:00 on the dashboard clock.**
+An armored van parks in front of the bank. Two guards get out and push a cart loaded with canvas bags toward the door.
+Ray-Ray: "Go."
 
-**2.6 — 2 s. Tu descends.**
-La portière, le trottoir, la porte vitrée de la banque, les gardes et le chariot juste devant toi. Tu entres derrière eux.
+**2.6 — 2 s. You get out.**
+The door, the sidewalk, the bank's glass door, the guards and the cart right in front of you. You walk in behind them.
 
 ---
 
-## SCÈNE 3 — 12:00, le hall (~10 s + choix + ~15 s)
-Un seul lieu, le hall. Six versions de cette scène, mêmes plans. Ce qui change : le déguisement au bord de l’image, ce que montre le moniteur en 3.2, et la troisième option si tu as pris la corne.
+## SCENE 3 — 12:00, the lobby (~10 s + choice + ~15 s)
+One single location, the lobby. Six versions of this scene, same shots. What changes: the disguise at the edge of the image, what the monitor shows in 3.2, and the third option if you took the horn.
 
-**3.1 — 4 s. Plan large, le hall.**
-Frais, marbre pastel, climatisation qui ronfle. Une affiche dans le haut du cadre : WE ♥ YOUR MONEY. À gauche, un distributeur de tickets. Trois guichets, des clients qui font la queue. Au fond, la porte ronde du coffre, ouverte. Au-dessus, un écran rouge : TIME LOCK · OPEN 12:00–12:02.
-Les deux gardes poussent le chariot par un portillon au bout des guichets, derrière le comptoir, vers le coffre.
+**3.1 — 4 s. Wide shot, the lobby.**
+Cool, pastel marble, humming air conditioning. A poster in the top of the frame: WE ♥ YOUR MONEY. On the left, a ticket dispenser. Three teller windows, customers in line. At the back, the round vault door, open. Above it, a red screen: TIME LOCK · OPEN 12:00–12:02.
+The two guards push the cart through a gate at the end of the teller windows, behind the counter, toward the vault.
 
-**3.2 — 3 s. Le moniteur de surveillance, au-dessus des guichets.**
-Il montre l’image de la caméra de l’entrée, il y a trois secondes : toi qui passes la porte.
-- flamant : un flamant rose qui entre. Un enfant, dans la queue, le doigt tendu vers toi : « Flamingo! »
-- uniforme : un flic, écusson POILCE lisible. Le garde le plus proche te fait un signe de tête : « Officer. »
-- lunettes : ton visage. C’est la première fois qu’on le voit. Net, lunettes de soleil, mâchoire serrée. Personne dans le hall ne te regarde.
+**3.2 — 3 s. The security monitor, above the teller windows.**
+It shows the entrance camera feed from three seconds ago: you coming through the door.
+- flamingo: a pink flamingo walking in. A child in line, pointing at you: "Flamingo!"
+- uniform: a cop, POILCE badge readable. The nearest guard nods at you: "Officer."
+- sunglasses: your face. It's the first time we see it. Sharp, sunglasses, clenched jaw. No one in the lobby looks at you.
 
-**3.3 — 3 s. Le compteur.**
-Ray-Ray, dans l’oreillette : « Clock's running. »
-L’écran du coffre, dans le haut du cadre : 12:00:41.
+**3.3 — 3 s. The counter.**
+Ray-Ray, in the earpiece: "Clock's running."
+The vault screen, in the top of the frame: 12:00:41.
 
-**CHOIX — s’affiche sur 3.3, bande du bas, 6 s.**
-Si tu n’as pas pris la corne au marché :
-Take a number (défaut) / Jump the counter
-Si tu l’as prise :
-Take a number (défaut) / Jump the counter / Blow the air horn
+**CHOICE — appears over 3.3, bottom strip, 6 s.**
+If you didn't take the horn at the market:
+Take a number (default) / Jump the counter
+If you took it:
+Take a number (default) / Jump the counter / Blow the air horn
 
 **3.4a — TAKE A NUMBER, 16 s.**
-Ta main tire un ticket du distributeur : B-48, dans le haut du cadre. Ding. L’écran au-dessus des guichets passe tout de suite à NOW SERVING B-48.
-Tu vas au guichet du milieu. Ta main pose la serviette, côté verso, ton écriture au stylo :
+Your hand pulls a ticket from the dispenser: B-48, in the top of the frame. Ding. The screen above the teller windows immediately switches to NOW SERVING B-48.
+You go to the middle window. Your hand lays down the napkin, back side up, your handwriting in pen:
 THIS IS A ROBBERY. PLEASE.
-La guichetière lit. Elle sourit, polie.
-- flamant : « Love the costume. »
-- uniforme : « Of course, officer. »
-- lunettes : elle lève les yeux vers le moniteur, vers ton visage dessus, puis vers toi. « Sure. »
-Elle remplit un sac en papier CORAL COAST avec les billets de son tiroir. Au dernier moment, elle y glisse une petite liasse plus épaisse que les autres, un fil fin qui dépasse. On le voit, dans le haut du cadre. Elle ne se cache pas vraiment.
-Elle te tend le sac. « Have a nice day. »
-Pas d’alarme. Le hall continue comme avant.
-Ray-Ray : « …Did she just say have a nice day? »
+The teller reads it. She smiles, polite.
+- flamingo: "Love the costume."
+- uniform: "Of course, officer."
+- sunglasses: she looks up at the monitor, at your face on it, then at you. "Sure."
+She fills a CORAL COAST paper bag with the bills from her drawer. At the last moment, she slips in a small bundle thicker than the others, a thin wire sticking out. We see it, in the top of the frame. She isn't really hiding it.
+She hands you the bag. "Have a nice day."
+No alarm. The lobby carries on as before.
+Ray-Ray: "…Did she just say have a nice day?"
 
 **3.4b — JUMP THE COUNTER, 14 s.**
-Tu cours vers le guichet du milieu. Tes mains se plantent sur le comptoir. Ralenti. Les bordereaux de dépôt s’envolent comme des confettis.
-- lunettes : réception parfaite de l’autre côté, comme au cinéma. Le présentoir à stylos tombe.
-- uniforme : en plein saut, le pantalon se déchire, un RRRIP énorme. Réception quand même.
-- flamant : les pattes accrochent le comptoir. Tu bascules, la caméra fait un tour, tu atterris tête la première dans le chariot d’argent. Des plumes roses flottent dans le cadre.
-Vitesse normale. L’alarme hurle. Les deux gardes lâchent le chariot et plongent derrière le comptoir vers le téléphone d’urgence. Les clients crient.
-Ta main attrape un sac de toile sur le chariot. Tu ressors par le portillon, dans le hall.
-Ray-Ray : « That's loud. That's very loud. »
+You run toward the middle window. Your hands plant on the counter. Slow motion. Deposit slips fly up like confetti.
+- sunglasses: perfect landing on the other side, like in the movies. The pen stand falls over.
+- uniform: mid-jump, the pants rip, an enormous RRRIP. Landing anyway.
+- flamingo: the legs catch on the counter. You tip over, the camera spins, you land head first in the cash cart. Pink feathers float in the frame.
+Normal speed. The alarm screams. The two guards drop the cart and dive behind the counter toward the emergency phone. Customers scream.
+Your hand grabs a canvas bag from the cart. You come back out through the gate, into the lobby.
+Ray-Ray: "That's loud. That's very loud."
 
-**3.4c — BLOW THE AIR HORN, 14 s.** Seulement si tu as pris la corne en 1.5a.
-Ta main sort la corne de ta poche (avec les moufles roses, en uniforme, ou à main nue) et la lève. Tu appuies. Pfft. Un filet d’air. Rien.
-Tout le hall se tourne vers toi. Une seconde de silence.
-Tu appuies encore. HONK. Énorme.
-Tout le monde se couche par terre : les clients, les trois guichetières, les deux gardes. La casquette d’un garde roule sur le marbre et s’arrête contre ta chaussure. Silence. Personne n’a touché à rien.
-Tu passes le portillon, jusqu’au chariot. Ta main prend un sac de toile, puis un deuxième. Tu reviens dans le hall.
-Ray-Ray : « …Did everyone just lie down? You got ninety seconds before somebody stands up. »
-
----
-
-## SCÈNE 4 — 12:01, la porte (~7 s + choix)
-Toujours le hall. Neuf versions, mêmes plans : le déguisement au bord de l’image, et ce que tu tiens / ce qu’on entend selon la scène 3.
-
-**4.1 — 4 s. Le milieu du hall, ce que tu tiens.**
-Tes mains, en bas du haut de l’image :
-- ticket : le sac en papier CORAL COAST, le fil qui dépasse. Le hall est calme, les clients font la queue.
-- comptoir : un sac de toile. L’alarme hurle, les gardes sont accroupis derrière le comptoir avec le téléphone.
-- corne : deux sacs de toile. Tout le monde est toujours allongé. Silence.
-
-**4.2 — 3 s. Tu regardes autour de toi.**
-Derrière toi, la porte du coffre ouverte, l’écran : 12:01:30. Devant toi, la porte vitrée. Dehors, le camion de glaces, Ray-Ray qui fait de grands signes par la vitre. Plus loin, de l’autre côté de la rue, la plage et les flamants de la fête.
-Ray-Ray : « Truck. Now. »
-
-**CHOIX — s’affiche sur 4.2, bande du bas, 6 s.**
-Stick to the plan (défaut) / Blend in / Hide in the vault
-
-**Le seuil — 2 s, seulement si tu as pris un ticket ET que tu passes la porte (Stick to the plan ou Blend in).**
-Ta main pousse la porte vitrée. Au moment où tu passes, le sac en papier saute avec un pop sec. Un nuage rose fluo te monte au visage. Quand il retombe :
-- flamant : rose sur rose. Ça se voit à peine. Quelques plumes plus vives.
-- uniforme : les manches bleues sont roses.
-- lunettes : tes mains et tes avant-bras sont roses.
-Le sac fume un peu. L’argent est dedans.
-Si tu as pris Hide in the vault, tu ne passes pas la porte, et ce plan n’existe pas.
+**3.4c — BLOW THE AIR HORN, 14 s.** Only if you took the horn in 1.5a.
+Your hand pulls the horn out of your pocket (with the pink mittens, in uniform, or bare-handed) and raises it. You press. Pfft. A trickle of air. Nothing.
+The whole lobby turns toward you. One second of silence.
+You press again. HONK. Enormous.
+Everyone lies down on the floor: the customers, the three tellers, the two guards. A guard's cap rolls across the marble and stops against your shoe. Silence. No one has touched anything.
+You go through the gate, to the cart. Your hand takes a canvas bag, then a second one. You come back into the lobby.
+Ray-Ray: "…Did everyone just lie down? You got ninety seconds before somebody stands up."
 
 ---
 
-## FIN 1 — SCOOPED. Corne, puis Stick to the plan (~24 s)
+## SCENE 4 — 12:01, the door (~7 s + choice)
+Still the lobby. Nine versions, same shots: the disguise at the edge of the image, and what you're holding / what we hear depending on scene 3.
 
-**F1.0 — 4 s. Le camion. On le voit.**
-Tu sors par la porte vitrée, deux sacs, tu traverses le trottoir, Ray-Ray a déjà ouvert la portière. Tu montes.
-Ray-Ray : « Lose the disguise. »
-Tes mains enlèvent la tête de flamant (la grille rose quitte l’image), ou la casquette, ou les lunettes (le bord teinté disparaît), et les laissent tomber à tes pieds.
+**4.1 — 4 s. The middle of the lobby, what you're holding.**
+Your hands, at the bottom of the upper part of the image:
+- ticket: the CORAL COAST paper bag, the wire sticking out. The lobby is calm, customers are in line.
+- counter: a canvas bag. The alarm screams, the guards are crouched behind the counter with the phone.
+- horn: two canvas bags. Everyone is still lying down. Silence.
 
-**F1.1 — 4 s. La cabine.**
-La musique du toit repart toute seule. Ray-Ray frappe le tableau de bord. Elle continue. Il laisse tomber. Le camion démarre, au pas.
-Dans le rétroviseur extérieur, dans le haut du cadre : trois enfants courent derrière le camion.
+**4.2 — 3 s. You look around.**
+Behind you, the open vault door, the screen: 12:01:30. In front of you, the glass door. Outside, the ice cream truck, Ray-Ray waving wildly through the window. Further on, across the street, the beach and the party flamingos.
+Ray-Ray: "Truck. Now."
 
-**F1.2 — 5 s. Le pare-brise.**
-L’horloge passe à 12:02. Derrière vous, au loin, l’alarme de la banque se met à hurler.
-Deux voitures de police arrivent en face, sirènes, et vous croisent à toute vitesse vers la banque. Elles ne ralentissent pas pour un camion de glaces.
-Ray-Ray, sans tourner la tête : « Act natural. »
+**CHOICE — appears over 4.2, bottom strip, 6 s.**
+Stick to the plan (default) / Blend in / Hide in the vault
 
-**F1.3 — 4 s. La vitre de Ray-Ray.**
-Un gamin court à côté de la cabine, un dollar levé. Ray-Ray prend le dollar, lui tend une glace à l’eau par la fenêtre, sans s’arrêter.
+**The threshold — 2 s, only if you took a ticket AND you go through the door (Stick to the plan or Blend in).**
+Your hand pushes the glass door. As you go through, the paper bag bursts with a sharp pop. A cloud of neon pink rises into your face. When it settles:
+- flamingo: pink on pink. It barely shows. A few brighter feathers.
+- uniform: the blue sleeves are pink.
+- sunglasses: your hands and forearms are pink.
+The bag smokes a little. The money is inside.
+If you chose Hide in the vault, you don't go through the door, and this shot doesn't exist.
 
-**F1.4 — 4 s. La chaussée, puis le congélateur.**
-Le camion repasse sur la chaussée au-dessus de l’eau. Tu te retournes vers l’arrière. Tes mains soulèvent le couvercle du congélateur : de la buée, puis deux sacs de toile entre les bâtonnets. La musique joue toujours.
+---
 
-**F1.5 — carton, plein cadre, haut de l’image :**
+## ENDING 1 — SCOOPED. Horn, then Stick to the plan (~24 s)
+
+**F1.0 — 4 s. The truck. We see it.**
+You come out through the glass door, two bags, you cross the sidewalk, Ray-Ray has already opened the door. You get in.
+Ray-Ray: "Lose the disguise."
+Your hands take off the flamingo head (the pink mesh leaves the image), or the cap, or the sunglasses (the tinted edge disappears), and drop them at your feet.
+
+**F1.1 — 4 s. The cab.**
+The roof music starts again by itself. Ray-Ray bangs the dashboard. It keeps going. He gives up. The truck pulls away, at walking pace.
+In the side mirror, in the top of the frame: three kids running after the truck.
+
+**F1.2 — 5 s. The windshield.**
+The clock turns 12:02. Behind you, in the distance, the bank alarm starts screaming.
+Two police cars come the other way, sirens, and race past you toward the bank. They don't slow down for an ice cream truck.
+Ray-Ray, without turning his head: "Act natural."
+
+**F1.3 — 4 s. Ray-Ray's window.**
+A kid runs alongside the cab, a dollar held up. Ray-Ray takes the dollar, hands him a popsicle through the window, without stopping.
+
+**F1.4 — 4 s. The causeway, then the freezer.**
+The truck drives back over the causeway above the water. You turn toward the back. Your hands lift the freezer lid: mist, then two canvas bags between the popsicles. The music is still playing.
+
+**F1.5 — title card, full frame, top of the image:**
 SCOOPED.
 Top speed 30 mph. Never needed more.
 
 ---
 
-## FIN 2 — 30 MPH. Comptoir, puis Stick to the plan (~24 s)
+## ENDING 2 — 30 MPH. Counter, then Stick to the plan (~24 s)
 
-**F2.0 — 4 s. Le camion.**
-Tu sors en courant, un sac, l’alarme derrière toi. Tu montes.
-Ray-Ray : « Lose the disguise. » Tes mains enlèvent la tête de flamant, la casquette ou les lunettes.
+**F2.0 — 4 s. The truck.**
+You run out, one bag, the alarm behind you. You get in.
+Ray-Ray: "Lose the disguise." Your hands take off the flamingo head, the cap or the sunglasses.
 
-**F2.1 — 4 s. La cabine.**
-La musique du toit part toute seule. Ray-Ray écrase l’accélérateur. Dans le rétroviseur extérieur : la voiture de police de 2.4 déboîte derrière vous, gyrophare.
+**F2.1 — 4 s. The cab.**
+The roof music starts by itself. Ray-Ray floors the gas. In the side mirror: the police car from 2.4 pulls out behind you, lights flashing.
 
-**F2.2 — 4 s. Le compteur de vitesse, dans le haut du cadre.**
-L’aiguille monte, monte, et tremble à 30. Elle ne va pas plus loin. Le moteur hurle. La musique couvre le moteur.
+**F2.2 — 4 s. The speedometer, in the top of the frame.**
+The needle climbs, climbs, and trembles at 30. It goes no further. The engine screams. The music drowns out the engine.
 
-**F2.3 — 5 s. La vitre de Ray-Ray.**
-La voiture de police se met à votre hauteur, sans effort. Le flic, coude à la portière : « Pull over. »
-Ray-Ray, le doigt vers le toit qui chante : « Can't. It does that. »
-Un joggeur, écouteurs, vous double par la droite.
+**F2.3 — 5 s. Ray-Ray's window.**
+The police car pulls up alongside you, effortlessly. The cop, elbow on the door: "Pull over."
+Ray-Ray, pointing at the singing roof: "Can't. It does that."
+A jogger, earbuds in, passes you on the right.
 
-**F2.4 — 4 s. Le pare-brise.**
-Au bout du front de mer, deux voitures de police en travers. Le camion s’arrête. La musique continue.
-Le flic à la vitre de Ray-Ray, il regarde le menu peint sur le flanc : « …You got rocket pops? »
-Ray-Ray lui en tend une.
+**F2.4 — 4 s. The windshield.**
+At the end of the waterfront, two police cars parked across the road. The truck stops. The music keeps going.
+The cop at Ray-Ray's window looks at the menu painted on the side: "…You got rocket pops?"
+Ray-Ray hands him one.
 
-**F2.5 — 3 s. Tes mains.**
-Une main de policier les ramène l’une contre l’autre. Les menottes se ferment sur tes poignets. Clic. La musique joue toujours.
+**F2.5 — 3 s. Your hands.**
+A police officer's hand brings them together. The handcuffs close on your wrists. Click. The music is still playing.
 
-**F2.6 — carton :**
+**F2.6 — title card:**
 TOP SPEED: 30 MPH.
 
 ---
 
-## FIN 3 — PINK. Ticket, puis Stick to the plan (~22 s)
+## ENDING 3 — PINK. Ticket, then Stick to the plan (~22 s)
 
-**F3.0 — 4 s. Le seuil, puis le camion.**
-Le plan du seuil : pop, nuage rose. Tu traverses le trottoir dans ta fumée rose. Ray-Ray t’attrape le bras et te tire dans la cabine. Il te regarde et hurle :
-« WHY ARE YOU PINK? »
-Puis : « Lose the disguise. » Tes mains roses enlèvent la tête de flamant, la casquette ou les lunettes.
+**F3.0 — 4 s. The threshold, then the truck.**
+The threshold shot: pop, pink cloud. You cross the sidewalk in your pink smoke. Ray-Ray grabs your arm and pulls you into the cab. He looks at you and yells:
+"WHY ARE YOU PINK?"
+Then: "Lose the disguise." Your pink hands take off the flamingo head, the cap or the sunglasses.
 
-**F3.1 — 4 s. La cabine.**
-La musique part toute seule. Le camion démarre. Dans le rétroviseur : personne derrière vous. Pas de sirène. Le hall n’a pas sonné.
+**F3.1 — 4 s. The cab.**
+The music starts by itself. The truck pulls away. In the mirror: no one behind you. No siren. The lobby didn't ring.
 
-**F3.2 — 4 s. Le volant.**
-La chaussée au-dessus de l’eau. Les mains de Ray-Ray sur le volant, celles qui t’ont attrapé le bras : roses aussi. Il les regarde.
+**F3.2 — 4 s. The steering wheel.**
+The causeway over the water. Ray-Ray's hands on the wheel, the ones that grabbed your arm: pink too. He looks at them.
 
-**F3.3 — 5 s. Le congélateur.**
-Tes mains roses soulèvent le couvercle. Le sac en papier ouvert : chaque billet est rose fluo. L’encre coule dans les glaces à l’eau.
-Ray-Ray : « …We robbed a bank for pink money. »
+**F3.3 — 5 s. The freezer.**
+Your pink hands lift the lid. The paper bag, open: every bill is neon pink. The ink runs into the popsicles.
+Ray-Ray: "…We robbed a bank for pink money."
 
-**F3.4 — 3 s. La vitre du comptoir du camion.**
-La main rose de Ray-Ray retourne la pancarte : OPEN devient CLOSED.
+**F3.4 — 3 s. The truck's serving window.**
+Ray-Ray's pink hand flips the sign: OPEN becomes CLOSED.
 
-**F3.5 — carton :**
+**F3.5 — title card:**
 YOU GOT AWAY. THE MONEY DIDN'T.
 
 ---
 
-## FIN 4 — FLOCK. Flamingo suit, puis Blend in (~24 s)
-La grille rose du bec est au bord de l’image d’un bout à l’autre.
+## ENDING 4 — FLOCK. Flamingo suit, then Blend in (~24 s)
+The pink mesh of the beak is at the edge of the image from start to finish.
 
-**F4.0 — 3 s. La porte, selon le hall.**
-- corne : tu sors, silence. Au milieu de la rue, derrière toi, l’alarme part (12:02).
-- comptoir : tu sors dans l’alarme.
-- ticket : le plan du seuil, rose sur rose.
-Tu ne vas pas vers le camion. Tu passes devant. Ray-Ray, dans l’oreillette : « Truck's THIS way— »
+**F4.0 — 3 s. The door, depending on the lobby.**
+- horn: you walk out, silence. In the middle of the street, behind you, the alarm goes off (12:02).
+- counter: you walk out into the alarm.
+- ticket: the threshold shot, pink on pink.
+You don't head for the truck. You walk past it. Ray-Ray, in the earpiece: "Truck's THIS way—"
 
-**F4.1 — 4 s. Tu traverses la rue jusqu’au sable.**
-La caméra se dandine, tes pattes de flamant dans le bas du cadre. La fête FLAMINGO FLING, sur la plage, une quarantaine de flamants roses qui dansent autour d’une enceinte.
+**F4.1 — 4 s. You cross the street to the sand.**
+The camera waddles, your flamingo feet at the bottom of the frame. The FLAMINGO FLING party, on the beach, about forty pink flamingos dancing around a speaker.
 
-**F4.2 — 4 s. La mariée.**
-Elle, en voile et costume de flamant, te voit, t’attrape l’aile.
-« OH MY GOD, SHE GOT A MASCOT! »
-Elles t’entraînent dans la ronde. La caméra tourne avec elles.
+**F4.2 — 4 s. The bride.**
+She, in a veil and flamingo costume, sees you, grabs your wing.
+"OH MY GOD, SHE GOT A MASCOT!"
+They pull you into the circle. The camera spins with them.
 
-**F4.3 — 3 s. Le selfie.**
-Un téléphone levé devant toi, dans le haut du cadre : sur l’écran, quarante flamants roses qui font la grimace. Tu es l’un d’eux. On ne sait plus lequel.
+**F4.3 — 3 s. The selfie.**
+A phone raised in front of you, in the top of the frame: on the screen, forty pink flamingos pulling faces. You are one of them. No one can tell which one anymore.
 
-**F4.4 — 5 s. Les sirènes.**
-Deux voitures de police pilent sur le front de mer. Un flic court sur le sable, essoufflé :
-« Anyone see a flamingo? »
-Quarante têtes de flamants se tournent lentement vers lui. La tienne aussi.
-Ray-Ray, dans l’oreillette : « …I'll meet you somewhere. »
+**F4.4 — 5 s. The sirens.**
+Two police cars screech to a stop on the waterfront. A cop runs across the sand, out of breath:
+"Anyone see a flamingo?"
+Forty flamingo heads slowly turn toward him. Yours too.
+Ray-Ray, in the earpiece: "…I'll meet you somewhere."
 
-**F4.5 — 4 s. Le bus.**
-La mariée te pousse dans le bus FLAMINGO FLING avec les autres. Porte, marches, banquette. Par la vitre, le flic qui tourne sur lui-même au milieu des bouées. Le bus démarre.
-Tes moufles ouvrent ton sac sur tes genoux :
-- corne ou comptoir : des billets verts. La mariée : « Shots on the flamingo! »
-- ticket : des billets roses. La mariée : « IT'S THEMED! »
+**F4.5 — 4 s. The bus.**
+The bride pushes you onto the FLAMINGO FLING bus with the others. Door, steps, bench seat. Through the window, the cop turning in circles among the pool floats. The bus pulls away.
+Your mittens open your bag on your lap:
+- horn or counter: green bills. The bride: "Shots on the flamingo!"
+- ticket: pink bills. The bride: "IT'S THEMED!"
 
-**F4.6 — carton :**
+**F4.6 — title card:**
 HIDE IN PLAIN PINK.
 
 ---
 
-## FIN 5 — DEPUTIZED. POILCE uniform, puis Blend in (~22 s)
-Les manches de l’uniforme sont dans le cadre d’un bout à l’autre.
+## ENDING 5 — DEPUTIZED. POILCE uniform, then Blend in (~22 s)
+The uniform sleeves are in the frame from start to finish.
 
-**F5.0 — 3 s. La porte, selon le hall.**
-- corne : tu sors, silence. Sur le trottoir, derrière toi, l’alarme part (12:02).
-- comptoir : tu sors dans l’alarme.
-- ticket : le plan du seuil, manches roses.
-Tu passes devant le camion sans monter. Ray-Ray : « Truck's THIS way— »
+**F5.0 — 3 s. The door, depending on the lobby.**
+- horn: you walk out, silence. On the sidewalk, behind you, the alarm goes off (12:02).
+- counter: you walk out into the alarm.
+- ticket: the threshold shot, pink sleeves.
+You walk past the truck without getting in. Ray-Ray: "Truck's THIS way—"
 
-**F5.1 — 4 s. Le trottoir.**
-Deux voitures de police pilent devant toi. Un sergent à moustache saute dehors, voit l’uniforme. Il ne lit pas l’écusson.
-- corne ou comptoir : « Officer! Perimeter. Now. »
-- ticket : « Officer, you're hit! Paint bomb! Get on the perimeter! »
-Il te plaque un rouleau de ruban dans les mains : POLICE LINE DO NOT CROSS.
+**F5.1 — 4 s. The sidewalk.**
+Two police cars screech to a stop in front of you. A mustached sergeant jumps out, sees the uniform. He doesn't read the badge.
+- horn or counter: "Officer! Perimeter. Now."
+- ticket: "Officer, you're hit! Paint bomb! Get on the perimeter!"
+He shoves a roll of tape into your hands: POLICE LINE DO NOT CROSS.
 
-**F5.2 — 5 s. Tes mains déroulent le ruban.**
-D’une colonne de la banque à l’autre. Ton sac est par terre, à tes pieds, dans le cadre. Un agent te met un gobelet de café dans la main. « Thanks, officer. »
-Ray-Ray, dans l’oreillette : « …Are you working there now? »
+**F5.2 — 5 s. Your hands unroll the tape.**
+From one column of the bank to the other. Your bag is on the ground, at your feet, in the frame. An officer puts a cup of coffee in your hand. "Thanks, officer."
+Ray-Ray, in the earpiece: "…Are you working there now?"
 
-**F5.3 — 4 s. Le gamin.**
-Un enfant avec une glace s’arrête devant toi, de l’autre côté du ruban. Il fixe ta poitrine. Il lit, lentement :
-« Poil… say. »
+**F5.3 — 4 s. The kid.**
+A child with an ice cream stops in front of you, on the other side of the tape. He stares at your chest. He reads, slowly:
+"Poil… say."
 
-**F5.4 — 3 s. Le sergent.**
-Il se retourne. Il regarde l’enfant, puis ta poitrine. Il plisse les yeux sur l’écusson. Arrêt sur image.
+**F5.4 — 3 s. The sergeant.**
+He turns around. He looks at the child, then at your chest. He squints at the badge. Freeze frame.
 
-**F5.5 — carton :**
+**F5.5 — title card:**
 EMPLOYEE OF THE MONTH.
 
 ---
 
-## FIN 6 — FACE. Just sunglasses, puis Blend in (~22 s)
-Le bord teinté des lunettes est dans le cadre d’un bout à l’autre.
+## ENDING 6 — FACE. Just sunglasses, then Blend in (~22 s)
+The tinted edge of the sunglasses is in the frame from start to finish.
 
-**F6.0 — 3 s. La porte, selon le hall.**
-- corne : tu sors, silence. Sur le trottoir, derrière toi, l’alarme part (12:02).
-- comptoir : tu sors dans l’alarme.
-- ticket : le plan du seuil, mains roses.
-Tu passes devant le camion sans monter. Ray-Ray : « Truck's THIS way— »
+**F6.0 — 3 s. The door, depending on the lobby.**
+- horn: you walk out, silence. On the sidewalk, behind you, the alarm goes off (12:02).
+- counter: you walk out into the alarm.
+- ticket: the threshold shot, pink hands.
+You walk past the truck without getting in. Ray-Ray: "Truck's THIS way—"
 
-**F6.1 — 3 s. Tu traverses la rue, l’air de rien, vers le bar de plage.**
+**F6.1 — 3 s. You cross the street, casually, toward the beach bar.**
 
-**F6.2 — 4 s. La télé au-dessus du comptoir, dans le haut du cadre.**
-Plus la météo. Un bandeau : BREAKING · OCEAN BEACH BANK ROBBERY. Et l’image du moniteur de la banque, celle de 3.2 : ton visage, tes lunettes.
-Ray-Ray : « How is the news faster than the cops? »
+**F6.2 — 4 s. The TV above the counter, in the top of the frame.**
+No more weather. A banner: BREAKING · OCEAN BEACH BANK ROBBERY. And the image from the bank's monitor, the one from 3.2: your face, your sunglasses.
+Ray-Ray: "How is the news faster than the cops?"
 
-**F6.3 — 4 s. La plage.**
-Le barman regarde la télé, puis toi. Les gens au comptoir regardent la télé, puis toi. Sur le sable, des têtes se lèvent. Trente téléphones se lèvent vers toi.
-Une touriste : « It's him! »
-- ticket seulement : « He's pink now! »
+**F6.3 — 4 s. The beach.**
+The bartender looks at the TV, then at you. The people at the counter look at the TV, then at you. On the sand, heads come up. Thirty phones rise toward you.
+A tourist: "It's him!"
+- ticket only: "He's pink now!"
 
-**F6.4 — 5 s. Tu recules.**
-La caméra recule sur le sable, puis dans l’eau. Les vagues dans le bas du cadre. De l’eau jusqu’à la taille. Ton sac flotte à côté de toi. Le bruit d’un hélicoptère qui arrive au-dessus.
+**F6.4 — 5 s. You back away.**
+The camera backs up across the sand, then into the water. The waves at the bottom of the frame. Water up to your waist. Your bag floats next to you. The sound of a helicopter arriving overhead.
 
-**F6.5 — 3 s. Un téléphone tendu vers toi, au bord de l’eau.**
-Sur son écran : toi, de face, de loin, dans l’eau. En haut : LIVE · 2.4M watching.
+**F6.5 — 3 s. A phone held out toward you, at the water's edge.**
+On its screen: you, from the front, from far away, in the water. At the top: LIVE · 2.4M watching.
 
-**F6.6 — carton :**
+**F6.6 — title card:**
 TRENDING IN VICE CITY.
 
 ---
 
-## FIN 7 — MONDAY. Hide in the vault (~22 s)
-Tu ne passes pas la porte de la banque. Le sac du ticket n’explose pas.
+## ENDING 7 — MONDAY. Hide in the vault (~22 s)
+You don't go through the bank's door. The ticket bag doesn't explode.
 
-**F7.0 — 4 s. Demi-tour, selon le hall.**
-- corne : tu enjambes un garde allongé devant le coffre. Il ne bouge pas.
-- comptoir : tu passes derrière les gardes accroupis au téléphone, dans l’alarme. Ils ne lèvent pas la tête.
-- ticket : tu traverses le hall calme, ton sac en papier. Personne ne te suit des yeux.
-Tu entres dans le coffre. Ray-Ray : « Truck's THE OTHER way— »
+**F7.0 — 4 s. Turning back, depending on the lobby.**
+- horn: you step over a guard lying in front of the vault. He doesn't move.
+- counter: you pass behind the guards crouched at the phone, in the alarm. They don't look up.
+- ticket: you cross the calm lobby, your paper bag in hand. No one follows you with their eyes.
+You step into the vault. Ray-Ray: "Truck's THE OTHER way—"
 
-**F7.1 — 3 s. La porte.**
-Tes mains attrapent la grosse poignée de la porte ronde et tirent. Elle pivote lentement. THUNK. Noir total. L’alarme, s’il y en avait une, n’est plus qu’un bourdonnement.
+**F7.1 — 3 s. The door.**
+Your hands grab the big handle of the round door and pull. It swings slowly. THUNK. Total darkness. The alarm, if there was one, is now only a hum.
 
-**F7.2 — 3 s. Dans le noir.**
-Tes mains enlèvent ton déguisement : la tête de flamant tombe, ou la casquette, ou les lunettes. Puis la lampe de ton téléphone s’allume.
+**F7.2 — 3 s. In the dark.**
+Your hands take off your disguise: the flamingo head falls, or the cap, or the sunglasses. Then your phone's flashlight comes on.
 
-**F7.3 — 4 s. La lampe balaie le coffre.**
-Des étagères, des piles de billets jusqu’au plafond. Puis, sur la porte, côté intérieur, un écran rouge, dans le haut du cadre :
+**F7.3 — 4 s. The flashlight sweeps the vault.**
+Shelves, stacks of bills up to the ceiling. Then, on the door, inside, a red screen, in the top of the frame:
 TIME LOCK ENGAGED · NEXT OPENING: MON 9:00 AM
 
-**F7.4 — 5 s. Tu t’assois sur une pile de billets.**
-Ray-Ray, dans l’oreillette : « Where are you? »
-Un temps.
-« …Cuz? »
-Un temps. Il a compris.
-« It's Friday, cuz. »
+**F7.4 — 5 s. You sit down on a stack of bills.**
+Ray-Ray, in the earpiece: "Where are you?"
+A beat.
+"…Cuz?"
+A beat. He gets it.
+"It's Friday, cuz."
 
-**F7.5 — carton :**
+**F7.5 — title card:**
 RICH UNTIL MONDAY.
 
 ---
 
-## Ce qui est établi à l’image, pour ne plus avoir à le deviner
+## What is established on screen, so no one has to guess it again
 
-- Ray-Ray est présenté au premier plan, de face, avant de parler. La main qui reçoit les billets est la tienne.
-- Le déguisement se voit au bord de l’image dès 1.7 (grille rose, manches bleues, bord teinté) et dans le miroir du stand. Il disparaît seulement quand tes mains l’enlèvent (camion ou coffre).
-- Tu vas du marché au camion à pied (1.8), du marché à la banque en camion (2.1–2.4), du camion à la banque à pied (2.6). Ensuite, aucune fin ne quitte la rue sans qu’on voie le véhicule partir.
-- Ton visage n’apparaît que si tu as gardé tes lunettes : sur le moniteur en 3.2, et sur la télé du bar en F6.2. Toujours la même image.
-- La corne n’existe que si tu as touché le bac en 1.4. « Blow the air horn » n’existe que dans ces routes.
-- Le sac du ticket explose au seuil de la banque, et seulement si tu passes la porte. Dans le coffre, il n’explose pas.
-- La musique du camion part toute seule, dès 2.1, et dans chaque fin en camion.
-- Le bus FLAMINGO FLING, la télé du bar et la voiture de police sont tous les trois montrés en 2.4, avant d’être utiles.
-- Le vendredi est écrit sur la serviette en 2.3 ; le time lock est montré en 3.1 avant de se fermer en F7.
+- Ray-Ray is introduced in the foreground, facing us, before he speaks. The hand receiving the bills is yours.
+- The disguise shows at the edge of the image from 1.7 on (pink mesh, blue sleeves, tinted edge) and in the stall mirror. It only disappears when your hands take it off (truck or vault).
+- You go from the market to the truck on foot (1.8), from the market to the bank by truck (2.1–2.4), from the truck to the bank on foot (2.6). After that, no ending leaves the street without us seeing the vehicle leave.
+- Your face only appears if you kept your sunglasses: on the monitor in 3.2, and on the bar TV in F6.2. Always the same image.
+- The horn only exists if you touched the bin in 1.4. "Blow the air horn" only exists on those paths.
+- The ticket bag explodes at the bank's threshold, and only if you go through the door. In the vault, it doesn't explode.
+- The truck's music starts by itself, from 2.1 on, and in every truck ending.
+- The FLAMINGO FLING bus, the bar TV and the police car are all three shown in 2.4, before they become useful.
+- Friday is written on the napkin in 2.3; the time lock is shown in 3.1 before it closes in F7.
 
 ---

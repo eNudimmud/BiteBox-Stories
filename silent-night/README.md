@@ -1,8 +1,8 @@
 # SILENT NIGHT
 
-BiteBox, 9:16. Court. Un seul fil : le soir de Noël de Walter, le 24 décembre, de 19:00 à 21:00, deux maisons côte à côte.
+BiteBox, 9:16. Short. One single thread: Walter's Christmas Eve, December 24, from 19:00 to 21:00, two houses side by side.
 
-- [histoire.md](histoire.md) — ce qui se passe, parcours compris
-- [storyboard.md](storyboard.md) — plan par plan : ce qu’on voit, ce qu’on entend, où on est, quand le choix apparaît
+- [story.md](story.md) — what happens, every path included
+- [storyboard.md](storyboard.md) — shot by shot: what you see, what you hear, where you are, when the choice appears
 
-C’est toi, Walter, un vieux monsieur très grincheux. On voit sa tête. Ses nouveaux voisins, les Delgado, font un Noël énorme qui déborde chez lui. Trois fois, tu choisis un geste grincheux ou un geste un peu moins grincheux, et on voit tout de suite ce que ça donne. S’il va chez les voisins, son Noël devient chaud et drôle, à leur table. S’il reste chez lui et coupe leur fête, il finit encore plus grincheux, tout seul.
+You are Walter, a very grumpy old man. We see his face. His new neighbors, the Delgados, are throwing a huge Christmas that spills over into his place. Three times, you choose a grumpy move or a slightly less grumpy one, and you see right away what it leads to. If he goes next door, his Christmas turns warm and funny, at their table. If he stays home and cuts off their party, he ends up even grumpier, all alone.
